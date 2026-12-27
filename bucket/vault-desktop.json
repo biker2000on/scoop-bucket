@@ -2,7 +2,7 @@
     "version": "0.1.0",
     "description": "Desktop client for Bitwarden with real folder trees, search across accounts, and key access for agents",
     "homepage": "https://github.com/biker2000on/vault-desktop",
-    "license": "Proprietary",
+    "license": "MIT",
     "notes": [
         "Quit Vault Desktop from its tray icon before updating, and close programs that use vault-agent.exe, such as Claude Code.",
         "Answering Windows passkey prompts needs developer mode. Turn that feature off in the app before uninstalling.",
