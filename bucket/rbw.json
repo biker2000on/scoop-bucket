@@ -1,0 +1,28 @@
+{
+    "version": "1.15.0-windows.1",
+    "description": "Unofficial Bitwarden command-line client, with Windows support",
+    "homepage": "https://github.com/biker2000on/rbw",
+    "license": "MIT",
+    "notes": [
+        "rbw asks for passwords through a pinentry program. Install one, such as pinentry-w32 from Gpg4win.",
+        "Then run: rbw config set pinentry <path to a pinentry .exe>"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/biker2000on/rbw/releases/download/v1.15.0-windows.1/rbw-windows-x64.zip",
+            "hash": "353214d54623a7927557a463dcb35436ae27fffdf4e70d6b61c3f6a2053af4c0"
+        }
+    },
+    "bin": ["rbw.exe", "rbw-agent.exe"],
+    "checkver": {
+        "github": "https://github.com/biker2000on/rbw",
+        "regex": "tag/v([\\d.]+-windows\\.\\d+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/biker2000on/rbw/releases/download/v$version/rbw-windows-x64.zip"
+            }
+        }
+    }
+}
