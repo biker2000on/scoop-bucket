@@ -1,5 +1,5 @@
 {
-    "version": "1.15.0-windows.2",
+    "version": "1.15.0-windows.3",
     "description": "Unofficial Bitwarden command-line client, with Windows support",
     "homepage": "https://github.com/biker2000on/rbw",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/biker2000on/rbw/releases/download/v1.15.0-windows.2/rbw-windows-x64.zip",
-            "hash": "b0d6b2a1299db4e3f106f3cb02a5c7e1f020b5db800111f6da688b0a5e3a2f6e"
+            "url": "https://github.com/biker2000on/rbw/releases/download/v1.15.0-windows.3/rbw-windows-x64.zip",
+            "hash": "af939fca7650aecd0a3f41b3cd39dfebf9e0d764f606093f4a4fcca17ca2c1a9"
         }
     },
     "bin": [
