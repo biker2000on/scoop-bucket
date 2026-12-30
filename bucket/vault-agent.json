@@ -1,5 +1,5 @@
 {
-    "version": "0.4.7",
+    "version": "0.4.8",
     "description": "Lets agents and fnox in a VMware virtual machine use the vaults that Vault Desktop has open on the host PC",
     "homepage": "https://github.com/biker2000on/vault-desktop",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/biker2000on/vault-desktop/releases/download/v0.4.7/vault-agent-windows-x64.zip",
-            "hash": "5a46d1a053b080b53a168d86296aeb70340b36eab18aa5bc6e674584568cb903"
+            "url": "https://github.com/biker2000on/vault-desktop/releases/download/v0.4.8/vault-agent-windows-x64.zip",
+            "hash": "b8b6fc89d92041347184ac5fc75032868fc43be0b1f9130fdc6cf6f99626dce0"
         }
     },
     "bin": "vault-agent.exe",
