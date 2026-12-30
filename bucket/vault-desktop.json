@@ -1,5 +1,5 @@
 {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "description": "Desktop client for Bitwarden with real folder trees, search across accounts, and key access for agents",
     "homepage": "https://github.com/biker2000on/vault-desktop",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/biker2000on/vault-desktop/releases/download/v0.4.3/vault-desktop-windows-x64.zip",
-            "hash": "ad00ea088dae1705ea843ea63fb16418581f535b375789e79571257636cce6a3"
+            "url": "https://github.com/biker2000on/vault-desktop/releases/download/v0.4.4/vault-desktop-windows-x64.zip",
+            "hash": "18fe78503a4f6002521b0c5175ebae8e8fbf7500e5561a130b7caecea44f878e"
         }
     },
     "shortcuts": [
